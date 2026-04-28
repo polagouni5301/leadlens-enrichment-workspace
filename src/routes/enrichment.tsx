@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { AppShell } from "@/components/AppShell";
-import { Card } from "@/components/ui-bits";
+import { Card, PageHeader } from "@/components/ui-bits";
 import {
   CheckCircle2,
   AlertTriangle,
@@ -69,45 +69,35 @@ function EnrichmentPage() {
         </div>
       }
     >
-      <div className="mx-auto max-w-[1400px] p-6 pb-32">
-        {/* Lead header */}
-        <Card className="mb-6 overflow-hidden">
-          <div className="flex flex-wrap items-start justify-between gap-4 p-6">
-            <div className="flex items-start gap-4">
-              <div className="grid h-14 w-14 place-items-center rounded-2xl bg-[image:var(--gradient-primary)] text-white shadow-[var(--shadow-soft)]">
-                <Building2 className="h-6 w-6" />
-              </div>
-              <div>
-                <div className="flex items-center gap-2">
-                  <h1 className="text-2xl font-bold tracking-tight">NebulaStream AI</h1>
-                  <span className="grid h-5 w-5 place-items-center rounded-full bg-info-soft text-[color:var(--info)]">
-                    <ShieldCheck className="h-3.5 w-3.5" />
-                  </span>
-                </div>
-                <div className="mt-2 flex flex-wrap items-center gap-4 text-xs text-muted-foreground">
-                  <span className="inline-flex items-center gap-1.5"><Link2 className="h-3.5 w-3.5" /> nebulastream.io</span>
-                  <span>•</span>
-                  <span className="inline-flex items-center gap-1.5"><Globe className="h-3.5 w-3.5" /> B2B SaaS / Data Infrastructure</span>
-                  <span>•</span>
-                  <span className="inline-flex items-center gap-1.5"><MapPin className="h-3.5 w-3.5" /> San Francisco, CA</span>
-                </div>
-              </div>
-            </div>
-            <div className="flex flex-col items-end gap-3">
-              <div className="label-caps">Enrichment Verdict</div>
-              <div className="flex items-center gap-2">
-                <button className="inline-flex h-10 items-center gap-2 rounded-xl bg-[color:var(--success)] px-4 text-sm font-bold text-success-foreground shadow-[var(--shadow-soft)]">
-                  <CheckCircle2 className="h-4 w-4" /> PASS
-                </button>
-                <button className="inline-flex h-10 items-center gap-2 rounded-xl border bg-card px-4 text-sm font-semibold text-muted-foreground hover:bg-muted">
-                  <XCircle className="h-4 w-4" /> DQ
-                </button>
-              </div>
-            </div>
-          </div>
-        </Card>
+      <div className="mx-auto max-w-[1400px] p-6 pb-32 lg:p-8">
+        <PageHeader
+          eyebrow="Lead LD-2026-0461 · enrichment lab"
+          title="NebulaStream AI"
+          description="A line-by-line audit of every signal that moved this record from raw intake to a clean, deliverable pass."
+          meta={
+            <>
+              <span className="inline-flex items-center gap-1.5"><Link2 className="h-3.5 w-3.5" /> nebulastream.io</span>
+              <span className="h-1 w-1 rounded-full bg-border" />
+              <span className="inline-flex items-center gap-1.5"><Globe className="h-3.5 w-3.5" /> B2B SaaS · Data Infrastructure</span>
+              <span className="h-1 w-1 rounded-full bg-border" />
+              <span className="inline-flex items-center gap-1.5"><MapPin className="h-3.5 w-3.5" /> San Francisco, CA</span>
+              <span className="h-1 w-1 rounded-full bg-border" />
+              <span className="inline-flex items-center gap-1.5"><ShieldCheck className="h-3.5 w-3.5 text-[color:var(--success)]" /> Verified domain</span>
+            </>
+          }
+          actions={
+            <>
+              <button className="inline-flex h-10 items-center gap-2 rounded-xl border bg-card px-4 text-sm font-semibold text-muted-foreground hover:bg-muted">
+                <XCircle className="h-4 w-4" /> Mark DQ
+              </button>
+              <button className="inline-flex h-10 items-center gap-2 rounded-xl bg-[color:var(--success)] px-4 text-sm font-bold text-success-foreground shadow-[var(--shadow-elevated)] transition-transform hover:-translate-y-0.5">
+                <CheckCircle2 className="h-4 w-4" /> Pass lead
+              </button>
+            </>
+          }
+        />
 
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+        <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-3">
           {/* Checklist */}
           <div className="space-y-4 lg:col-span-2">
             <div className="flex items-center gap-2">
@@ -266,7 +256,7 @@ function EnrichmentPage() {
       </div>
 
       {/* Footer action bar */}
-      <div className="fixed inset-x-0 bottom-0 z-20 border-t bg-background/90 px-6 py-3 backdrop-blur lg:left-[240px]">
+      <div className="fixed inset-x-0 bottom-0 z-20 border-t bg-background/90 px-6 py-3 backdrop-blur lg:left-[256px]">
         <div className="mx-auto flex max-w-[1400px] items-center justify-between gap-4">
           <div className="flex items-center gap-3 text-xs text-muted-foreground">
             <kbd className="rounded-md border bg-card px-1.5 py-0.5 font-mono text-[10px]">ALT + [</kbd> Previous Lead
@@ -274,7 +264,7 @@ function EnrichmentPage() {
           </div>
           <div className="flex items-center gap-2">
             <button className="rounded-xl px-4 py-2 text-sm font-semibold text-muted-foreground hover:bg-muted">Discard</button>
-            <button className="inline-flex items-center gap-2 rounded-xl bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground shadow-[var(--shadow-soft)] hover:opacity-90">
+            <button className="inline-flex items-center gap-2 rounded-xl bg-foreground px-4 py-2 text-sm font-semibold text-background shadow-[var(--shadow-elevated)] transition-transform hover:-translate-y-0.5">
               Save & Process Next <ChevronRight className="h-4 w-4" />
             </button>
           </div>
