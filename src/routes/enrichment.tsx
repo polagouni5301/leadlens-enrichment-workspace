@@ -256,7 +256,7 @@ function EnrichmentPage() {
       </div>
 
       {/* Footer action bar */}
-      <div className="fixed inset-x-0 bottom-0 z-20 border-t bg-background/90 px-6 py-3 backdrop-blur lg:left-[240px]">
+      <div className="fixed inset-x-0 bottom-0 z-20 border-t bg-background/90 px-6 py-3 backdrop-blur lg:left-[256px]">
         <div className="mx-auto flex max-w-[1400px] items-center justify-between gap-4">
           <div className="flex items-center gap-3 text-xs text-muted-foreground">
             <kbd className="rounded-md border bg-card px-1.5 py-0.5 font-mono text-[10px]">ALT + [</kbd> Previous Lead
