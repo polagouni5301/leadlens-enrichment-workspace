@@ -100,17 +100,17 @@ function LeadSearchPage() {
         {/* Filters bar */}
         <Card>
           <div className="flex flex-wrap items-center gap-3 border-b p-3">
-            <div className="inline-flex rounded-lg bg-muted p-1">
+            <div className="inline-flex rounded-xl border bg-muted/60 p-1">
               {tabs.map((t, i) => (
                 <button
                   key={t}
                   className={
                     i === 0
-                      ? "rounded-md bg-card px-3 py-1.5 text-xs font-semibold shadow-[var(--shadow-soft)]"
-                      : "rounded-md px-3 py-1.5 text-xs font-medium text-muted-foreground hover:text-foreground"
+                      ? "inline-flex items-center gap-1 rounded-lg bg-foreground px-3 py-1.5 text-xs font-semibold text-background shadow-[var(--shadow-soft)]"
+                      : "inline-flex items-center gap-1 rounded-lg px-3 py-1.5 text-xs font-medium text-muted-foreground hover:text-foreground"
                   }
                 >
-                  {i === 3 && <Bot className="mr-1 inline h-3.5 w-3.5" />}
+                  {i === 3 && <Bot className="h-3.5 w-3.5" />}
                   {t}
                 </button>
               ))}
@@ -177,13 +177,13 @@ function LeadSearchPage() {
       <div className="pointer-events-none fixed inset-x-0 bottom-6 z-30 flex justify-center px-4">
         <div className="pointer-events-auto flex items-center gap-3 rounded-2xl border bg-card p-2 pl-4 shadow-[var(--shadow-elevated)]">
           <div className="flex items-center gap-2 pr-3">
-            <div className="grid h-8 w-8 place-items-center rounded-full bg-primary text-xs font-bold text-primary-foreground tabular">{selectedCount}</div>
+            <div className="grid h-8 w-8 place-items-center rounded-full bg-foreground text-xs font-bold text-background tabular">{selectedCount}</div>
             <div className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Leads<br />Selected</div>
           </div>
           <div className="h-8 w-px bg-border" />
           <button className="inline-flex h-9 items-center gap-1.5 rounded-lg border bg-card px-3 text-xs font-semibold hover:bg-muted"><RotateCcw className="h-3.5 w-3.5" /> Re-run Enrichment</button>
           <button className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-danger-soft px-3 text-xs font-semibold text-[color:var(--danger)] ring-1 ring-inset ring-danger/20 hover:bg-danger hover:text-danger-foreground"><Ban className="h-3.5 w-3.5" /> Mark DQ</button>
-          <button className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-primary px-3 text-xs font-semibold text-primary-foreground hover:opacity-90"><FileDown className="h-3.5 w-3.5" /> Bulk Export</button>
+          <button className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-foreground px-3 text-xs font-semibold text-background hover:opacity-90"><FileDown className="h-3.5 w-3.5" /> Bulk Export</button>
           <button className="grid h-9 w-9 place-items-center rounded-lg text-muted-foreground hover:bg-muted"><X className="h-4 w-4" /></button>
         </div>
       </div>
