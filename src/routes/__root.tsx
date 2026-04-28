@@ -36,11 +36,15 @@ export const Route = createRootRoute({
       { title: "LeadLens — A Clinical Lead Enrichment Workspace" },
       { name: "description", content: "Validate, enrich and qualify B2B leads with a 7-point clinical pipeline. Built for revenue teams that obsess over data quality." },
       { name: "author", content: "LeadLens" },
-      { property: "og:title", content: "LeadLens — Clinical Lead Enrichment" },
-      { property: "og:description", content: "Validate, enrich and qualify B2B leads with a 7-point clinical pipeline." },
+      { property: "og:title", content: "LeadLens — A Clinical Lead Enrichment Workspace" },
+      { property: "og:description", content: "Validate, enrich and qualify B2B leads with a 7-point clinical pipeline. Built for revenue teams that obsess over data quality." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "LeadLens — A Clinical Lead Enrichment Workspace" },
+      { name: "twitter:description", content: "Validate, enrich and qualify B2B leads with a 7-point clinical pipeline. Built for revenue teams that obsess over data quality." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/50792676-16a5-4a0e-9be2-ba148bdf7837/id-preview-9a0d5ed3--27cbd4bc-6fc8-4d1c-834c-c2bbd495f91f.lovable.app-1777397863554.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/50792676-16a5-4a0e-9be2-ba148bdf7837/id-preview-9a0d5ed3--27cbd4bc-6fc8-4d1c-834c-c2bbd495f91f.lovable.app-1777397863554.png" },
     ],
     links: [
       {
