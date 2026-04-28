@@ -60,29 +60,29 @@ function LeadSearchPage() {
         <PageHeader
           eyebrow="Batch ENR_4492-BX · enriched 14:32 PT"
           title="Q4 Enterprise SaaS Expansion"
-          description="A 47-lead batch sourced from LinkedIn Sales Nav, validated against the 7-point clinical pipeline."
-          meta={
-            <>
-              <span className="inline-flex items-center gap-1.5"><Users className="h-3.5 w-3.5" /> 47 leads</span>
-              <span className="h-1 w-1 rounded-full bg-border" />
-              <span className="inline-flex items-center gap-1.5"><CalendarDays className="h-3.5 w-3.5" /> Oct 24, 2023</span>
-              <span className="h-1 w-1 rounded-full bg-border" />
-              <span className="inline-flex items-center gap-1.5"><User className="h-3.5 w-3.5" /> Alex Chen</span>
-            </>
-          }
-          actions={
-            <>
-              <button className="grid h-10 w-10 place-items-center rounded-xl border bg-card hover:bg-muted">
-                <RefreshCw className="h-4 w-4" />
-              </button>
-              <button className="grid h-10 w-10 place-items-center rounded-xl border bg-card hover:bg-muted">
-                <MoreVertical className="h-4 w-4" />
-              </button>
-              <button className="inline-flex h-10 items-center gap-2 rounded-xl bg-foreground px-4 text-sm font-semibold text-background shadow-[var(--shadow-elevated)] transition-transform hover:-translate-y-0.5">
-                <Download className="h-4 w-4" /> Export Dataset
-              </button>
-            </>
-          }
+          // description="A 47-lead batch sourced from LinkedIn Sales Nav, validated against the 7-point clinical pipeline."
+          // meta={
+          //   <>
+          //     <span className="inline-flex items-center gap-1.5"><Users className="h-3.5 w-3.5" /> 47 leads</span>
+          //     <span className="h-1 w-1 rounded-full bg-border" />
+          //     <span className="inline-flex items-center gap-1.5"><CalendarDays className="h-3.5 w-3.5" /> Oct 24, 2023</span>
+          //     <span className="h-1 w-1 rounded-full bg-border" />
+          //     <span className="inline-flex items-center gap-1.5"><User className="h-3.5 w-3.5" /> Alex Chen</span>
+          //   </>
+          // }
+          // actions={
+          //   <>
+          //     <button className="grid h-10 w-10 place-items-center rounded-xl border bg-card hover:bg-muted">
+          //       <RefreshCw className="h-4 w-4" />
+          //     </button>
+          //     <button className="grid h-10 w-10 place-items-center rounded-xl border bg-card hover:bg-muted">
+          //       <MoreVertical className="h-4 w-4" />
+          //     </button>
+          //     <button className="inline-flex h-10 items-center gap-2 rounded-xl bg-foreground px-4 text-sm font-semibold text-background shadow-[var(--shadow-elevated)] transition-transform hover:-translate-y-0.5">
+          //       <Download className="h-4 w-4" /> Export Dataset
+          //     </button>
+          //   </>
+          // }
         />
 
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4">

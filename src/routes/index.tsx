@@ -54,30 +54,30 @@ function Index() {
         </div>
       }
     >
-      <div className="mx-auto max-w-[1400px] space-y-8 p-6 lg:p-8">
+      <div className="mx-auto max-w-[1600px] space-y-6 p-6 pb-32 lg:p-8">
         {/* <PageHeader
           eyebrow="Tuesday, April 28 — Workspace overview"
           title="Pipeline is healthy. 412 records in active enrichment."
-          description="A clinical view of every lead moving through validation, enrichment and AISDR routing today."
-          meta={
-            <>
-              <span className="inline-flex items-center gap-1.5"><Activity className="h-3.5 w-3.5 text-[color:var(--success)]" /> All providers online</span>
-              <span className="h-1 w-1 rounded-full bg-border" />
-              <span>Last sync 14:31:02 PT</span>
-              <span className="h-1 w-1 rounded-full bg-border" />
-              <span>Scope <span className="font-mono text-foreground">workspace://main</span></span>
-            </>
-          }
-          actions={
-            <>
-              <button className="inline-flex h-10 items-center gap-2 rounded-xl border bg-card px-4 text-sm font-semibold shadow-[var(--shadow-soft)] hover:bg-muted">
-                <FileSpreadsheet className="h-4 w-4" /> Import sheet
-              </button>
-              <button className="inline-flex h-10 items-center gap-2 rounded-xl bg-foreground px-4 text-sm font-semibold text-background shadow-[var(--shadow-elevated)] transition-transform hover:-translate-y-0.5">
-                <Sparkles className="h-4 w-4" /> Run enrichment
-              </button>
-            </>
-          }
+          // description="A clinical view of every lead moving through validation, enrichment and AISDR routing today."
+          // meta={
+          //   <>
+          //     <span className="inline-flex items-center gap-1.5"><Activity className="h-3.5 w-3.5 text-[color:var(--success)]" /> All providers online</span>
+          //     <span className="h-1 w-1 rounded-full bg-border" />
+          //     <span>Last sync 14:31:02 PT</span>
+          //     <span className="h-1 w-1 rounded-full bg-border" />
+          //     <span>Scope <span className="font-mono text-foreground">workspace://main</span></span>
+          //   </>
+          // }
+          // actions={
+          //   <>
+          //     <button className="inline-flex h-10 items-center gap-2 rounded-xl border bg-card px-4 text-sm font-semibold shadow-[var(--shadow-soft)] hover:bg-muted">
+          //       <FileSpreadsheet className="h-4 w-4" /> Import sheet
+          //     </button>
+          //     <button className="inline-flex h-10 items-center gap-2 rounded-xl bg-foreground px-4 text-sm font-semibold text-background shadow-[var(--shadow-elevated)] transition-transform hover:-translate-y-0.5">
+          //       <Sparkles className="h-4 w-4" /> Run enrichment
+          //     </button>
+          //   </>
+          // }
         /> */}
 
         {/* KPI strip */}
