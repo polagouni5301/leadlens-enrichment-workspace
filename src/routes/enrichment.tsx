@@ -264,7 +264,7 @@ function EnrichmentPage() {
           </div>
           <div className="flex items-center gap-2">
             <button className="rounded-xl px-4 py-2 text-sm font-semibold text-muted-foreground hover:bg-muted">Discard</button>
-            <button className="inline-flex items-center gap-2 rounded-xl bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground shadow-[var(--shadow-soft)] hover:opacity-90">
+            <button className="inline-flex items-center gap-2 rounded-xl bg-foreground px-4 py-2 text-sm font-semibold text-background shadow-[var(--shadow-elevated)] transition-transform hover:-translate-y-0.5">
               Save & Process Next <ChevronRight className="h-4 w-4" />
             </button>
           </div>
