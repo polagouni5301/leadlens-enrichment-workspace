@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { AppShell } from "@/components/AppShell";
-import { Card, ProgressBar, StatusPill } from "@/components/ui-bits";
+import { Card, PageHeader, ProgressBar, StatusPill } from "@/components/ui-bits";
 import {
   ChevronLeft,
   Download,
@@ -10,7 +10,6 @@ import {
   Settings2,
   X,
   Check,
-  Mail,
   Bot,
   RotateCcw,
   Ban,
@@ -32,6 +31,13 @@ const ROWS = [
   { sel: false, status: "DQ", tone: "danger" as const, name: "Elena Belova", email: "eb@freelancer.net", company: "Widow Labs", title: "Contractor", checks: ["domain: freelancer"], conf: 15 },
 ];
 
+const SUMMARY = [
+  { label: "Total in batch", value: "47", tone: "info" as const, badge: "BATCH" },
+  { label: "Passed", value: "31", tone: "success" as const, badge: "READY" },
+  { label: "AISDR Pipeline", value: "9", tone: "warning" as const, badge: "REVIEW" },
+  { label: "Disqualified", value: "7", tone: "danger" as const, badge: "FLAGGED" },
+];
+
 function LeadSearchPage() {
   const tabs = ["All", "Passed", "DQ", "AISDR"];
   const filters = ["Region: North America", "Industry: SaaS", "Confidence > 85%"];
@@ -44,35 +50,51 @@ function LeadSearchPage() {
           <button className="grid h-8 w-8 place-items-center rounded-lg hover:bg-muted">
             <ChevronLeft className="h-4 w-4" />
           </button>
-          <span className="text-muted-foreground">/ Enrichment Tasks /</span>
-          <span className="font-semibold text-primary">Q4 Enterprise SaaS Expansion</span>
+          <span className="text-muted-foreground">Enrichment Tasks</span>
+          <span className="text-muted-foreground">/</span>
+          <span className="font-semibold">Q4 Enterprise SaaS Expansion</span>
         </div>
       }
     >
-      <div className="mx-auto max-w-[1400px] space-y-5 p-6 pb-32">
-        {/* Header */}
-        <div className="flex flex-wrap items-start justify-between gap-4">
-          <div>
-            <h1 className="text-2xl font-bold tracking-tight">Enriched Dataset</h1>
-            <div className="mt-2 flex flex-wrap items-center gap-4 text-xs text-muted-foreground">
+      <div className="mx-auto max-w-[1400px] space-y-6 p-6 pb-32 lg:p-8">
+        <PageHeader
+          eyebrow="Batch ENR_4492-BX · enriched 14:32 PT"
+          title="Q4 Enterprise SaaS Expansion"
+          description="A 47-lead batch sourced from LinkedIn Sales Nav, validated against the 7-point clinical pipeline."
+          meta={
+            <>
               <span className="inline-flex items-center gap-1.5"><Users className="h-3.5 w-3.5" /> 47 leads</span>
-              <span>•</span>
+              <span className="h-1 w-1 rounded-full bg-border" />
               <span className="inline-flex items-center gap-1.5"><CalendarDays className="h-3.5 w-3.5" /> Oct 24, 2023</span>
-              <span>•</span>
+              <span className="h-1 w-1 rounded-full bg-border" />
               <span className="inline-flex items-center gap-1.5"><User className="h-3.5 w-3.5" /> Alex Chen</span>
-            </div>
-          </div>
-          <div className="flex items-center gap-2">
-            <button className="inline-flex h-10 items-center gap-2 rounded-xl bg-primary px-4 text-sm font-semibold text-primary-foreground shadow-[var(--shadow-soft)] transition-opacity hover:opacity-90">
-              <Download className="h-4 w-4" /> Export Dataset
-            </button>
-            <button className="grid h-10 w-10 place-items-center rounded-xl border bg-card hover:bg-muted">
-              <RefreshCw className="h-4 w-4" />
-            </button>
-            <button className="grid h-10 w-10 place-items-center rounded-xl border bg-card hover:bg-muted">
-              <MoreVertical className="h-4 w-4" />
-            </button>
-          </div>
+            </>
+          }
+          actions={
+            <>
+              <button className="grid h-10 w-10 place-items-center rounded-xl border bg-card hover:bg-muted">
+                <RefreshCw className="h-4 w-4" />
+              </button>
+              <button className="grid h-10 w-10 place-items-center rounded-xl border bg-card hover:bg-muted">
+                <MoreVertical className="h-4 w-4" />
+              </button>
+              <button className="inline-flex h-10 items-center gap-2 rounded-xl bg-foreground px-4 text-sm font-semibold text-background shadow-[var(--shadow-elevated)] transition-transform hover:-translate-y-0.5">
+                <Download className="h-4 w-4" /> Export Dataset
+              </button>
+            </>
+          }
+        />
+
+        <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
+          {SUMMARY.map((s) => (
+            <Card key={s.label} className="px-5 py-4">
+              <div className="flex items-center justify-between">
+                <div className="label-caps">{s.label}</div>
+                <StatusPill tone={s.tone}>{s.badge}</StatusPill>
+              </div>
+              <div className="mt-2 font-display tabular text-3xl font-bold tracking-tight">{s.value}</div>
+            </Card>
+          ))}
         </div>
 
         {/* Filters bar */}
