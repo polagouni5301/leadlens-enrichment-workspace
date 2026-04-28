@@ -50,11 +50,7 @@ function AISDRPage() {
     >
       <div className="mx-auto max-w-[1400px] space-y-6 p-6 lg:p-8">
         <PageHeader
-          eyebrow={
-            <>
-              Job ENR_4492-BX · started 14:32:01 PT
-            </>
-          }
+          eyebrow="Job ENR_4492-BX · started 14:32:01 PT"
           title="Enriching 47 leads — pipeline streaming live."
           description="Watch each record traverse the 7-point validation pipeline in real time. Estimated wrap-up at 14:41 PT."
           meta={
