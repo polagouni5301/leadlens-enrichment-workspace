@@ -9,8 +9,32 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as SettingsRouteImport } from './routes/settings'
+import { Route as LeadSearchRouteImport } from './routes/lead-search'
+import { Route as EnrichmentRouteImport } from './routes/enrichment'
+import { Route as AisdrRouteImport } from './routes/aisdr'
 import { Route as IndexRouteImport } from './routes/index'
 
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LeadSearchRoute = LeadSearchRouteImport.update({
+  id: '/lead-search',
+  path: '/lead-search',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnrichmentRoute = EnrichmentRouteImport.update({
+  id: '/enrichment',
+  path: '/enrichment',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AisdrRoute = AisdrRouteImport.update({
+  id: '/aisdr',
+  path: '/aisdr',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
@@ -19,28 +43,72 @@ const IndexRoute = IndexRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/aisdr': typeof AisdrRoute
+  '/enrichment': typeof EnrichmentRoute
+  '/lead-search': typeof LeadSearchRoute
+  '/settings': typeof SettingsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/aisdr': typeof AisdrRoute
+  '/enrichment': typeof EnrichmentRoute
+  '/lead-search': typeof LeadSearchRoute
+  '/settings': typeof SettingsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/aisdr': typeof AisdrRoute
+  '/enrichment': typeof EnrichmentRoute
+  '/lead-search': typeof LeadSearchRoute
+  '/settings': typeof SettingsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/aisdr' | '/enrichment' | '/lead-search' | '/settings'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/aisdr' | '/enrichment' | '/lead-search' | '/settings'
+  id: '__root__' | '/' | '/aisdr' | '/enrichment' | '/lead-search' | '/settings'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AisdrRoute: typeof AisdrRoute
+  EnrichmentRoute: typeof EnrichmentRoute
+  LeadSearchRoute: typeof LeadSearchRoute
+  SettingsRoute: typeof SettingsRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/lead-search': {
+      id: '/lead-search'
+      path: '/lead-search'
+      fullPath: '/lead-search'
+      preLoaderRoute: typeof LeadSearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/enrichment': {
+      id: '/enrichment'
+      path: '/enrichment'
+      fullPath: '/enrichment'
+      preLoaderRoute: typeof EnrichmentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/aisdr': {
+      id: '/aisdr'
+      path: '/aisdr'
+      fullPath: '/aisdr'
+      preLoaderRoute: typeof AisdrRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -53,6 +121,10 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AisdrRoute: AisdrRoute,
+  EnrichmentRoute: EnrichmentRoute,
+  LeadSearchRoute: LeadSearchRoute,
+  SettingsRoute: SettingsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
