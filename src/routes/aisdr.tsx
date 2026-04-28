@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { AppShell } from "@/components/AppShell";
-import { Card } from "@/components/ui-bits";
+import { Card, PageHeader } from "@/components/ui-bits";
 import {
   Building2,
   User,
@@ -8,6 +8,8 @@ import {
   Bot,
   Sparkles,
   Activity,
+  Pause,
+  Settings2,
 } from "lucide-react";
 
 export const Route = createFileRoute("/aisdr")({
@@ -46,28 +48,37 @@ function AISDRPage() {
         </div>
       }
     >
-      <div className="mx-auto max-w-[1400px] space-y-6 p-6">
-        {/* Header */}
-        <div className="flex flex-wrap items-start justify-between gap-4">
-          <div>
-            <div className="flex items-center gap-3">
-              <h1 className="text-2xl font-bold tracking-tight">Enriching 47 leads</h1>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-success-soft px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-[color:var(--success)] ring-1 ring-inset ring-success/30">
+      <div className="mx-auto max-w-[1400px] space-y-6 p-6 lg:p-8">
+        <PageHeader
+          eyebrow={
+            <>
+              Job ENR_4492-BX · started 14:32:01 PT
+            </>
+          }
+          title="Enriching 47 leads — pipeline streaming live."
+          description="Watch each record traverse the 7-point validation pipeline in real time. Estimated wrap-up at 14:41 PT."
+          meta={
+            <>
+              <span className="inline-flex items-center gap-1.5">
                 <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[color:var(--success)]" /> Running
               </span>
-            </div>
-            <div className="mt-2 text-xs text-muted-foreground">
-              Job initiated at <span className="tabular text-foreground">14:32:01</span> • ID: <span className="font-mono text-foreground">ENR_4492-BX</span>
-            </div>
-          </div>
-          <div className="text-right">
-            <div className="label-caps">Estimated Completion</div>
-            <div className="mt-1 flex items-baseline gap-2">
-              <div className="tabular text-2xl font-bold text-primary">14:41:00</div>
-              <div className="text-xs text-muted-foreground">(~4 m left)</div>
-            </div>
-          </div>
-        </div>
+              <span className="h-1 w-1 rounded-full bg-border" />
+              <span>~4 m left · ETA <span className="tabular text-foreground">14:41:00</span></span>
+              <span className="h-1 w-1 rounded-full bg-border" />
+              <span>Throughput <span className="tabular text-foreground">12.4 leads / min</span></span>
+            </>
+          }
+          actions={
+            <>
+              <button className="inline-flex h-10 items-center gap-2 rounded-xl border bg-card px-4 text-sm font-semibold shadow-[var(--shadow-soft)] hover:bg-muted">
+                <Pause className="h-4 w-4" /> Pause job
+              </button>
+              <button className="grid h-10 w-10 place-items-center rounded-xl border bg-card hover:bg-muted">
+                <Settings2 className="h-4 w-4" />
+              </button>
+            </>
+          }
+        />
 
         {/* Progress bar */}
         <Card className="overflow-hidden p-5">
