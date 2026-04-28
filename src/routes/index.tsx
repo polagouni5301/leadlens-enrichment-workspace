@@ -48,14 +48,14 @@ function Index() {
         <div className="relative w-full max-w-md">
           <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
           <input
-            placeholder="Search leads, domains, decision-makers…"
+            placeholder="Global Search leads.. "
             className="h-9 w-full rounded-xl border bg-card pl-9 pr-3 text-sm shadow-[var(--shadow-soft)] placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/30"
           />
         </div>
       }
     >
       <div className="mx-auto max-w-[1400px] space-y-8 p-6 lg:p-8">
-        <PageHeader
+        {/* <PageHeader
           eyebrow="Tuesday, April 28 — Workspace overview"
           title="Pipeline is healthy. 412 records in active enrichment."
           description="A clinical view of every lead moving through validation, enrichment and AISDR routing today."
@@ -78,7 +78,7 @@ function Index() {
               </button>
             </>
           }
-        />
+        /> */}
 
         {/* KPI strip */}
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
@@ -228,7 +228,7 @@ function Index() {
         </div>
 
         {/* Activity feed + engine */}
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+        {/* <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
           <Card className="lg:col-span-2">
             <SectionHeader
               eyebrow="Real-time"
@@ -294,7 +294,7 @@ function Index() {
               </div>
             </div>
           </Card>
-        </div>
+        </div> */}
       </div>
     </AppShell>
   );

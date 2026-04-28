@@ -18,9 +18,9 @@ import { cn } from "@/lib/utils";
 const NAV = [
   { to: "/", label: "Overview", icon: LayoutDashboard, badge: null, group: "Workspace" },
   { to: "/lead-search", label: "Lead Search", icon: Search, badge: "47", group: "Workspace" },
-  { to: "/enrichment", label: "Enrichment Lab", icon: Database, badge: null, group: "Workspace" },
-  { to: "/aisdr", label: "AISDR Pipeline", icon: Bot, badge: "live", group: "Intelligence" },
-  { to: "/settings", label: "Settings", icon: Settings, badge: null, group: "Account" },
+  { to: "/aisdr", label: "Enrichment Lab", icon: Database, badge: null, group: "Workspace" },
+  { to: "/enrichment", label: "AISDR Pipeline", icon: Bot, badge: "live", group: "Intelligence" },
+  // { to: "/settings", label: "Settings", icon: Settings, badge: null, group: "Account" },
 ] as const;
 
 function Logo() {
@@ -50,13 +50,13 @@ function Sidebar() {
     <aside className="fixed inset-y-0 left-0 z-30 hidden w-[256px] flex-col bg-surface-sidebar text-white/80 lg:flex">
       <Logo />
 
-      <div className="px-3 pb-4">
+      {/* <div className="px-3 pb-4">
         <button className="group flex w-full items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-left text-xs text-white/60 transition-colors hover:border-white/25 hover:bg-white/10 hover:text-white">
           <Search className="h-3.5 w-3.5" />
           <span className="flex-1">Quick search…</span>
           <kbd className="rounded border border-white/15 bg-white/5 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-white/70">⌘K</kbd>
         </button>
-      </div>
+      </div> */}
 
       <nav className="flex-1 space-y-5 overflow-y-auto px-3">
         {Object.entries(grouped).map(([group, items]) => (
@@ -101,7 +101,7 @@ function Sidebar() {
       </nav>
 
       {/* Engine status */}
-      <div className="mx-3 mb-3 mt-5 rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.06] to-transparent p-4">
+      {/* <div className="mx-3 mb-3 mt-5 rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.06] to-transparent p-4">
         <div className="flex items-center justify-between">
           <div className="text-[10px] font-bold uppercase tracking-[0.16em] text-white/45">Enrichment Engine</div>
           <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-[color:var(--success)]">
@@ -126,7 +126,7 @@ function Sidebar() {
           <span>Throughput</span>
           <span className="text-white/70">2,140 / hr</span>
         </div>
-      </div>
+      </div> */}
 
       {/* User card */}
       <div className="m-3 mt-0 flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-3 transition-colors hover:bg-white/[0.08]">

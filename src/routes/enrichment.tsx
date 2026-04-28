@@ -14,6 +14,7 @@ import {
   MapPin,
   Link2,
   ChevronDown,
+  Search,
 } from "lucide-react";
 
 export const Route = createFileRoute("/enrichment")({
@@ -62,10 +63,14 @@ function ToggleChip({ children, active = false }: { children: React.ReactNode; a
 
 function EnrichmentPage() {
   return (
-    <AppShell
+     <AppShell
       topbar={
-        <div className="flex items-center gap-2 text-sm">
-          <span className="rounded-full bg-success-soft px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-[color:var(--success)] ring-1 ring-inset ring-success/30">Live Enrichment</span>
+        <div className="relative w-full max-w-md">
+          <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+          <input
+            placeholder="Search leads, domains, decision-makers…"
+            className="h-9 w-full rounded-xl border bg-card pl-9 pr-3 text-sm shadow-[var(--shadow-soft)] placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/30"
+          />
         </div>
       }
     >
