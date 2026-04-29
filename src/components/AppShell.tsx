@@ -184,7 +184,7 @@ export function AppShell({
   children: React.ReactNode;
 }) {
   return (
-    <div className="min-h-screen w-full bg-background text-foreground">
+    <div className="min-h-screen w-full text-foreground">
       <Sidebar />
       <div className="flex min-h-screen min-w-0 flex-col lg:pl-[256px]">
         <Topbar>{topbar}</Topbar>
