@@ -137,9 +137,10 @@
   }
 
   body {
-    background-color: var(--color-background);
+    background-color: oklch(0.22 0.12 285);
     background-image: var(--gradient-mesh);
     background-attachment: fixed;
+    background-size: cover;
     color: var(--color-foreground);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
