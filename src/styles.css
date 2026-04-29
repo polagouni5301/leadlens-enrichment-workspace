@@ -88,9 +88,9 @@
   --ring: oklch(0.55 0.24 285);
 
   /* Semantics — punchy lime success, coral danger, indigo info */
-  --success: oklch(0.72 0.2 142);
-  --success-foreground: oklch(0.22 0.08 145);
-  --success-soft: oklch(0.94 0.08 142);
+  --success: oklch(0.7 0.2 38);
+  --success-foreground: oklch(0.99 0 0);
+  --success-soft: oklch(0.95 0.06 38);
   --warning: oklch(0.78 0.16 65);
   --warning-foreground: oklch(0.32 0.1 55);
   --warning-soft: oklch(0.96 0.05 70);
