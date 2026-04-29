@@ -148,7 +148,7 @@ function Sidebar() {
 
 function Topbar({ children }: { children?: React.ReactNode }) {
   return (
-    <header className="sticky top-0 z-20 flex h-16 items-center gap-4 border-b border-border/60 bg-background/75 px-6 backdrop-blur-xl">
+    <header className="sticky top-0 z-20 flex h-16 items-center gap-4 border-b border-white/10 bg-[oklch(0.22_0.12_285_/_0.55)] px-6 backdrop-blur-2xl">
       <div className="flex flex-1 items-center gap-3 text-sm">{children}</div>
       <nav className="hidden items-center gap-1 rounded-full border bg-card p-1 text-sm shadow-[var(--shadow-soft)] md:flex">
         <a className="rounded-full bg-foreground px-3 py-1 text-xs font-semibold text-background" href="#">
@@ -184,7 +184,7 @@ export function AppShell({
   children: React.ReactNode;
 }) {
   return (
-    <div className="min-h-screen w-full bg-background text-foreground">
+    <div className="min-h-screen w-full text-foreground">
       <Sidebar />
       <div className="flex min-h-screen min-w-0 flex-col lg:pl-[256px]">
         <Topbar>{topbar}</Topbar>
