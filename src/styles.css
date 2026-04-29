@@ -111,13 +111,15 @@
   --gradient-primary: linear-gradient(135deg, oklch(0.18 0.015 270), oklch(0.28 0.04 275));
   --gradient-warm: linear-gradient(135deg, oklch(0.55 0.24 285), oklch(0.62 0.22 320));
   --gradient-editorial: linear-gradient(180deg, oklch(0.99 0.005 280) 0%, oklch(0.96 0.012 285) 100%);
-  /* The signature aurora — deep indigo → magenta → coral → amber */
+  /* Signature aurora — saturated indigo → magenta → coral → amber, like the reference */
   --gradient-mesh:
-    radial-gradient(at 8% 92%, oklch(0.42 0.22 275 / 0.55) 0px, transparent 42%),
-    radial-gradient(at 38% 100%, oklch(0.6 0.26 340 / 0.5) 0px, transparent 45%),
-    radial-gradient(at 78% 96%, oklch(0.7 0.22 30 / 0.5) 0px, transparent 45%),
-    radial-gradient(at 96% 8%, oklch(0.45 0.24 295 / 0.55) 0px, transparent 42%),
-    radial-gradient(at 60% 4%, oklch(0.65 0.22 18 / 0.4) 0px, transparent 40%);
+    radial-gradient(ellipse 60% 50% at 6% 88%, oklch(0.38 0.24 275) 0%, transparent 60%),
+    radial-gradient(ellipse 55% 45% at 32% 100%, oklch(0.55 0.28 340) 0%, transparent 60%),
+    radial-gradient(ellipse 55% 50% at 70% 96%, oklch(0.68 0.24 28) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 50% at 96% 70%, oklch(0.72 0.22 55) 0%, transparent 55%),
+    radial-gradient(ellipse 55% 45% at 92% 8%, oklch(0.4 0.26 295) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 40% at 50% 0%, oklch(0.55 0.24 18) 0%, transparent 55%),
+    linear-gradient(135deg, oklch(0.22 0.12 285) 0%, oklch(0.25 0.14 320) 50%, oklch(0.3 0.16 28) 100%);
   --gradient-aurora: linear-gradient(135deg, oklch(0.42 0.22 275), oklch(0.55 0.26 320), oklch(0.7 0.22 35));
 
   --shadow-soft: 0 1px 2px 0 oklch(0.18 0.05 275 / 0.04), 0 1px 3px 0 oklch(0.18 0.05 275 / 0.05);
