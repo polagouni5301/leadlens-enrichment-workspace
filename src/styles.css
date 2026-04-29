@@ -55,71 +55,76 @@
 }
 
 :root {
-  --radius: 0.75rem;
+  --radius: 0.875rem;
 
-  /* Finexa-inspired: warm cream canvas, deep forest ink */
-  --background: oklch(0.975 0.008 95);
-  --foreground: oklch(0.22 0.018 150);
+  /* Reference-inspired: white cards floating over indigo→magenta→orange aurora */
+  --background: oklch(0.985 0.003 280);
+  --foreground: oklch(0.18 0.02 270);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.22 0.018 150);
+  --card-foreground: oklch(0.18 0.02 270);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.22 0.018 150);
+  --popover-foreground: oklch(0.18 0.02 270);
 
-  /* Primary: deep forest green (Finexa hero) */
-  --primary: oklch(0.32 0.06 150);
-  --primary-foreground: oklch(0.98 0.01 100);
-  --primary-glow: oklch(0.72 0.16 145);
+  /* Primary: near-black ink (pill nav, primary buttons) */
+  --primary: oklch(0.18 0.015 270);
+  --primary-foreground: oklch(0.99 0 0);
+  --primary-glow: oklch(0.55 0.24 285);
 
-  --secondary: oklch(0.95 0.012 110);
-  --secondary-foreground: oklch(0.28 0.04 150);
-  --muted: oklch(0.955 0.01 100);
-  --muted-foreground: oklch(0.48 0.02 140);
+  --secondary: oklch(0.96 0.008 280);
+  --secondary-foreground: oklch(0.22 0.02 270);
+  --muted: oklch(0.96 0.006 280);
+  --muted-foreground: oklch(0.5 0.015 275);
 
-  /* Accent: vibrant lime/spring green for highlights and CTAs */
-  --accent: oklch(0.93 0.06 140);
-  --accent-foreground: oklch(0.3 0.08 150);
-  --accent-amber: oklch(0.78 0.18 142);
-  --accent-amber-soft: oklch(0.95 0.06 140);
+  /* Accent: deep indigo (recommended-automations card) */
+  --accent: oklch(0.93 0.05 285);
+  --accent-foreground: oklch(0.32 0.18 285);
+  --accent-amber: oklch(0.5 0.24 285);
+  --accent-amber-soft: oklch(0.94 0.06 285);
 
-  --destructive: oklch(0.58 0.19 28);
+  --destructive: oklch(0.6 0.22 25);
   --destructive-foreground: oklch(0.99 0 0);
-  --border: oklch(0.9 0.012 110);
-  --input: oklch(0.92 0.012 110);
-  --ring: oklch(0.72 0.16 145);
+  --border: oklch(0.92 0.006 280);
+  --input: oklch(0.93 0.006 280);
+  --ring: oklch(0.55 0.24 285);
 
-  /* Semantics — green-leaning, restrained */
-  --success: oklch(0.6 0.14 150);
-  --success-foreground: oklch(0.99 0 0);
-  --success-soft: oklch(0.95 0.05 145);
-  --warning: oklch(0.78 0.14 78);
-  --warning-foreground: oklch(0.34 0.08 60);
-  --warning-soft: oklch(0.96 0.045 85);
-  --danger: oklch(0.58 0.19 28);
+  /* Semantics — punchy lime success, coral danger, indigo info */
+  --success: oklch(0.72 0.2 142);
+  --success-foreground: oklch(0.22 0.08 145);
+  --success-soft: oklch(0.94 0.08 142);
+  --warning: oklch(0.78 0.16 65);
+  --warning-foreground: oklch(0.32 0.1 55);
+  --warning-soft: oklch(0.96 0.05 70);
+  --danger: oklch(0.65 0.22 28);
   --danger-foreground: oklch(0.99 0 0);
-  --danger-soft: oklch(0.955 0.035 28);
-  --info: oklch(0.55 0.1 220);
-  --info-soft: oklch(0.95 0.03 220);
+  --danger-soft: oklch(0.955 0.05 28);
+  --info: oklch(0.55 0.24 285);
+  --info-soft: oklch(0.94 0.06 285);
 
-  /* Surfaces — cream paper, ivory panels, deep forest ink */
-  --surface-canvas: oklch(0.97 0.01 95);
-  --surface-panel: oklch(0.96 0.012 100);
+  /* Surfaces — white cards, soft lavender panels, ink sidebar */
+  --surface-canvas: oklch(0.98 0.005 280);
+  --surface-panel: oklch(0.965 0.012 285);
   --surface-card: oklch(1 0 0);
-  --surface-raised: oklch(0.955 0.012 100);
-  --surface-sidebar: oklch(0.24 0.04 150);
-  --surface-ink: oklch(0.18 0.025 150);
+  --surface-raised: oklch(0.96 0.01 285);
+  --surface-sidebar: oklch(0.16 0.02 275);
+  --surface-ink: oklch(0.13 0.018 275);
 
-  --gradient-primary: linear-gradient(135deg, oklch(0.32 0.06 150), oklch(0.4 0.08 148));
-  --gradient-warm: linear-gradient(135deg, oklch(0.72 0.16 145), oklch(0.62 0.14 150));
-  --gradient-editorial: linear-gradient(180deg, oklch(0.98 0.01 95) 0%, oklch(0.955 0.012 100) 100%);
+  --gradient-primary: linear-gradient(135deg, oklch(0.18 0.015 270), oklch(0.28 0.04 275));
+  --gradient-warm: linear-gradient(135deg, oklch(0.55 0.24 285), oklch(0.62 0.22 320));
+  --gradient-editorial: linear-gradient(180deg, oklch(0.99 0.005 280) 0%, oklch(0.96 0.012 285) 100%);
+  /* The signature aurora — deep indigo → magenta → coral → amber */
   --gradient-mesh:
-    radial-gradient(at 100% 0%, oklch(0.92 0.07 140 / 0.45) 0px, transparent 45%),
-    radial-gradient(at 0% 100%, oklch(0.95 0.04 95 / 0.5) 0px, transparent 50%);
+    radial-gradient(at 8% 92%, oklch(0.42 0.22 275 / 0.55) 0px, transparent 42%),
+    radial-gradient(at 38% 100%, oklch(0.6 0.26 340 / 0.5) 0px, transparent 45%),
+    radial-gradient(at 78% 96%, oklch(0.7 0.22 30 / 0.5) 0px, transparent 45%),
+    radial-gradient(at 96% 8%, oklch(0.45 0.24 295 / 0.55) 0px, transparent 42%),
+    radial-gradient(at 60% 4%, oklch(0.65 0.22 18 / 0.4) 0px, transparent 40%);
+  --gradient-aurora: linear-gradient(135deg, oklch(0.42 0.22 275), oklch(0.55 0.26 320), oklch(0.7 0.22 35));
 
-  --shadow-soft: 0 1px 2px 0 oklch(0.22 0.04 150 / 0.04), 0 1px 3px 0 oklch(0.22 0.04 150 / 0.05);
-  --shadow-elevated: 0 8px 24px -8px oklch(0.22 0.04 150 / 0.12), 0 2px 6px -2px oklch(0.22 0.04 150 / 0.06);
-  --shadow-deep: 0 24px 48px -16px oklch(0.22 0.04 150 / 0.18), 0 4px 12px -4px oklch(0.22 0.04 150 / 0.08);
-  --shadow-glow: 0 0 0 4px oklch(0.72 0.16 145 / 0.18);
-  --shadow-inset-line: inset 0 1px 0 0 oklch(1 0 0 / 0.6), inset 0 -1px 0 0 oklch(0.22 0.04 150 / 0.04);
+  --shadow-soft: 0 1px 2px 0 oklch(0.18 0.05 275 / 0.04), 0 1px 3px 0 oklch(0.18 0.05 275 / 0.05);
+  --shadow-elevated: 0 10px 30px -10px oklch(0.18 0.05 275 / 0.18), 0 2px 6px -2px oklch(0.18 0.05 275 / 0.08);
+  --shadow-deep: 0 30px 60px -20px oklch(0.18 0.05 275 / 0.28), 0 6px 16px -6px oklch(0.18 0.05 275 / 0.12);
+  --shadow-glow: 0 0 0 4px oklch(0.55 0.24 285 / 0.18);
+  --shadow-inset-line: inset 0 1px 0 0 oklch(1 0 0 / 0.7), inset 0 -1px 0 0 oklch(0.18 0.05 275 / 0.04);
 }
 
 @layer base {
