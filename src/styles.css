@@ -57,76 +57,67 @@
 :root {
   --radius: 0.875rem;
 
-  /* Reference-inspired: white cards floating over indigo→magenta→orange aurora */
-  --background: oklch(0.985 0.003 280);
-  --foreground: oklch(0.18 0.02 270);
+  /* Editorial neutral canvas with a warm undertone */
+  --background: oklch(0.985 0.006 85);
+  --foreground: oklch(0.18 0.025 260);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.18 0.02 270);
+  --card-foreground: oklch(0.18 0.025 260);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.18 0.02 270);
+  --popover-foreground: oklch(0.18 0.025 260);
 
-  /* Primary: near-black ink (pill nav, primary buttons) */
-  --primary: oklch(0.18 0.015 270);
+  /* Deep editorial primary (ink-blue) + warm amber accent */
+  --primary: oklch(0.34 0.08 255);
   --primary-foreground: oklch(0.99 0 0);
-  --primary-glow: oklch(0.55 0.24 285);
+  --primary-glow: oklch(0.5 0.13 255);
 
-  --secondary: oklch(0.96 0.008 280);
-  --secondary-foreground: oklch(0.22 0.02 270);
-  --muted: oklch(0.96 0.006 280);
-  --muted-foreground: oklch(0.5 0.015 275);
+  --secondary: oklch(0.955 0.01 90);
+  --secondary-foreground: oklch(0.24 0.04 260);
+  --muted: oklch(0.96 0.008 85);
+  --muted-foreground: oklch(0.48 0.02 260);
+  --accent: oklch(0.94 0.05 75);
+  --accent-foreground: oklch(0.32 0.08 60);
+  --accent-amber: oklch(0.74 0.14 65);
+  --accent-amber-soft: oklch(0.95 0.05 75);
 
-  /* Accent: deep indigo (recommended-automations card) */
-  --accent: oklch(0.93 0.05 285);
-  --accent-foreground: oklch(0.32 0.18 285);
-  --accent-amber: oklch(0.5 0.24 285);
-  --accent-amber-soft: oklch(0.94 0.06 285);
-
-  --destructive: oklch(0.6 0.22 25);
+  --destructive: oklch(0.58 0.21 25);
   --destructive-foreground: oklch(0.99 0 0);
-  --border: oklch(0.92 0.006 280);
-  --input: oklch(0.93 0.006 280);
-  --ring: oklch(0.55 0.24 285);
+  --border: oklch(0.91 0.01 90);
+  --input: oklch(0.92 0.01 90);
+  --ring: oklch(0.5 0.13 255);
 
-  /* Semantics — punchy lime success, coral danger, indigo info */
-  --success: oklch(0.7 0.2 38);
+  --success: oklch(0.58 0.13 165);
   --success-foreground: oklch(0.99 0 0);
-  --success-soft: oklch(0.95 0.06 38);
-  --warning: oklch(0.78 0.16 65);
-  --warning-foreground: oklch(0.32 0.1 55);
-  --warning-soft: oklch(0.96 0.05 70);
-  --danger: oklch(0.65 0.22 28);
+  --success-soft: oklch(0.95 0.05 165);
+  --warning: oklch(0.74 0.14 65);
+  --warning-foreground: oklch(0.32 0.08 60);
+  --warning-soft: oklch(0.96 0.05 80);
+  --danger: oklch(0.58 0.21 25);
   --danger-foreground: oklch(0.99 0 0);
-  --danger-soft: oklch(0.955 0.05 28);
-  --info: oklch(0.55 0.24 285);
-  --info-soft: oklch(0.94 0.06 285);
+  --danger-soft: oklch(0.95 0.04 25);
+  --info: oklch(0.5 0.13 255);
+  --info-soft: oklch(0.95 0.04 255);
 
-  /* Surfaces — white cards, soft lavender panels, ink sidebar */
-  --surface-canvas: oklch(0.98 0.005 280);
-  --surface-panel: oklch(0.965 0.012 285);
+  /* Layered editorial surfaces */
+  --surface-canvas: oklch(0.98 0.008 85);
+  --surface-panel: oklch(0.97 0.01 85);
   --surface-card: oklch(1 0 0);
-  --surface-raised: oklch(0.96 0.01 285);
-  --surface-sidebar: oklch(0.16 0.02 275);
-  --surface-ink: oklch(0.13 0.018 275);
+  --surface-raised: oklch(0.96 0.012 80);
+  --surface-sidebar: oklch(0.22 0.03 260);
+  --surface-ink: oklch(0.18 0.03 260);
 
-  --gradient-primary: linear-gradient(135deg, oklch(0.18 0.015 270), oklch(0.28 0.04 275));
-  --gradient-warm: linear-gradient(135deg, oklch(0.55 0.24 285), oklch(0.62 0.22 320));
-  --gradient-editorial: linear-gradient(180deg, oklch(0.99 0.005 280) 0%, oklch(0.96 0.012 285) 100%);
-  /* Signature aurora — saturated indigo → magenta → coral → amber, like the reference */
+  --gradient-primary: linear-gradient(135deg, oklch(0.34 0.08 255), oklch(0.5 0.13 255));
+  --gradient-warm: linear-gradient(135deg, oklch(0.74 0.14 65), oklch(0.65 0.18 35));
+  --gradient-editorial: linear-gradient(180deg, oklch(0.99 0.005 85) 0%, oklch(0.96 0.01 85) 100%);
   --gradient-mesh:
-    radial-gradient(ellipse 60% 50% at 6% 88%, oklch(0.38 0.24 275) 0%, transparent 60%),
-    radial-gradient(ellipse 55% 45% at 32% 100%, oklch(0.55 0.28 340) 0%, transparent 60%),
-    radial-gradient(ellipse 55% 50% at 70% 96%, oklch(0.68 0.24 28) 0%, transparent 60%),
-    radial-gradient(ellipse 50% 50% at 96% 70%, oklch(0.72 0.22 55) 0%, transparent 55%),
-    radial-gradient(ellipse 55% 45% at 92% 8%, oklch(0.4 0.26 295) 0%, transparent 60%),
-    radial-gradient(ellipse 50% 40% at 50% 0%, oklch(0.55 0.24 18) 0%, transparent 55%),
-    linear-gradient(135deg, oklch(0.22 0.12 285) 0%, oklch(0.25 0.14 320) 50%, oklch(0.3 0.16 28) 100%);
-  --gradient-aurora: linear-gradient(135deg, oklch(0.42 0.22 275), oklch(0.55 0.26 320), oklch(0.7 0.22 35));
+    radial-gradient(at 8% 12%, oklch(0.94 0.05 75 / 0.45) 0px, transparent 55%),
+    radial-gradient(at 92% 8%, oklch(0.92 0.06 255 / 0.4) 0px, transparent 50%),
+    radial-gradient(at 50% 110%, oklch(0.95 0.05 165 / 0.35) 0px, transparent 60%);
 
-  --shadow-soft: 0 1px 2px 0 oklch(0.18 0.05 275 / 0.04), 0 1px 3px 0 oklch(0.18 0.05 275 / 0.05);
-  --shadow-elevated: 0 10px 30px -10px oklch(0.18 0.05 275 / 0.18), 0 2px 6px -2px oklch(0.18 0.05 275 / 0.08);
-  --shadow-deep: 0 30px 60px -20px oklch(0.18 0.05 275 / 0.28), 0 6px 16px -6px oklch(0.18 0.05 275 / 0.12);
-  --shadow-glow: 0 0 0 4px oklch(0.55 0.24 285 / 0.18);
-  --shadow-inset-line: inset 0 1px 0 0 oklch(1 0 0 / 0.7), inset 0 -1px 0 0 oklch(0.18 0.05 275 / 0.04);
+  --shadow-soft: 0 1px 2px 0 oklch(0.18 0.025 260 / 0.04), 0 1px 3px 0 oklch(0.18 0.025 260 / 0.05);
+  --shadow-elevated: 0 8px 24px -8px oklch(0.18 0.025 260 / 0.12), 0 2px 6px -2px oklch(0.18 0.025 260 / 0.06);
+  --shadow-deep: 0 24px 48px -16px oklch(0.18 0.025 260 / 0.18), 0 4px 12px -4px oklch(0.18 0.025 260 / 0.08);
+  --shadow-glow: 0 0 0 4px oklch(0.5 0.13 255 / 0.12);
+  --shadow-inset-line: inset 0 1px 0 0 oklch(1 0 0 / 0.6), inset 0 -1px 0 0 oklch(0.18 0.025 260 / 0.04);
 }
 
 @layer base {
@@ -137,10 +128,9 @@
   }
 
   body {
-    background-color: oklch(0.22 0.12 285);
+    background-color: var(--color-background);
     background-image: var(--gradient-mesh);
     background-attachment: fixed;
-    background-size: cover;
     color: var(--color-foreground);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
