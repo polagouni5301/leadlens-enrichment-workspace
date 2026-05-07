@@ -114,14 +114,19 @@
     radial-gradient(at 50% 110%, oklch(0.95 0.05 165 / 0.35) 0px, transparent 60%);
 
   --shadow-soft: 0 1px 2px 0 oklch(0.18 0.025 260 / 0.04), 0 1px 3px 0 oklch(0.18 0.025 260 / 0.05);
-  --shadow-elevated: 0 8px 24px -8px oklch(0.18 0.025 260 / 0.12), 0 2px 6px -2px oklch(0.18 0.025 260 / 0.06);
-  --shadow-deep: 0 24px 48px -16px oklch(0.18 0.025 260 / 0.18), 0 4px 12px -4px oklch(0.18 0.025 260 / 0.08);
+  --shadow-elevated:
+    0 8px 24px -8px oklch(0.18 0.025 260 / 0.12), 0 2px 6px -2px oklch(0.18 0.025 260 / 0.06);
+  --shadow-deep:
+    0 24px 48px -16px oklch(0.18 0.025 260 / 0.18), 0 4px 12px -4px oklch(0.18 0.025 260 / 0.08);
   --shadow-glow: 0 0 0 4px oklch(0.5 0.13 255 / 0.12);
-  --shadow-inset-line: inset 0 1px 0 0 oklch(1 0 0 / 0.6), inset 0 -1px 0 0 oklch(0.18 0.025 260 / 0.04);
+  --shadow-inset-line:
+    inset 0 1px 0 0 oklch(1 0 0 / 0.6), inset 0 -1px 0 0 oklch(0.18 0.025 260 / 0.04);
 }
 
 @layer base {
-  * { border-color: var(--color-border); }
+  * {
+    border-color: var(--color-border);
+  }
 
   html {
     font-feature-settings: "cv11", "ss01", "ss03";
@@ -143,7 +148,9 @@
     font-optical-sizing: auto;
   }
 
-  .tabular { font-variant-numeric: tabular-nums; }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
 
   .label-caps {
     font-size: 10.5px;
@@ -157,22 +164,48 @@
   .editorial-rule {
     height: 1px;
     width: 100%;
-    background: linear-gradient(to right, transparent, var(--color-border) 12%, var(--color-border) 88%, transparent);
+    background: linear-gradient(
+      to right,
+      transparent,
+      var(--color-border) 12%,
+      var(--color-border) 88%,
+      transparent
+    );
   }
 
-  .text-balance { text-wrap: balance; }
+  .text-balance {
+    text-wrap: balance;
+  }
 
-  ::-webkit-scrollbar { width: 10px; height: 10px; }
-  ::-webkit-scrollbar-track { background: transparent; }
-  ::-webkit-scrollbar-thumb { background: oklch(0.86 0.01 90); border-radius: 999px; border: 2px solid var(--background); }
-  ::-webkit-scrollbar-thumb:hover { background: oklch(0.74 0.02 90); }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: oklch(0.86 0.01 90);
+    border-radius: 999px;
+    border: 2px solid var(--background);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: oklch(0.74 0.02 90);
+  }
 
-  ::selection { background: oklch(0.5 0.13 255 / 0.18); color: var(--foreground); }
+  ::selection {
+    background: oklch(0.5 0.13 255 / 0.18);
+    color: var(--foreground);
+  }
 }
 
 @keyframes shimmer {
-  0% { background-position: -200% 0; }
-  100% { background-position: 200% 0; }
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
 }
 .shimmer {
   background: linear-gradient(90deg, transparent, oklch(1 0 0 / 0.5), transparent);
